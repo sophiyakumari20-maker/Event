@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  background: #000;
+}
+/*nav*/
+header{
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 999;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    padding: 15px 0;
+}
+.list{
+    margin-left: 150px;
+    display: flex;
+    gap: 30px;
+}
+
+.get{
+    padding: 5px;
+    border-radius: 20px;
+   margin-left:200px;
+   background-color: orange;
+   color: black;
+}
+
+.get a{
+  color: black;
+  text-decoration: none;
+}
+
+/*hero*/
+
+.hero{
+    margin-top: 150px;
+    text-align: center;
+    
+}
+.hero span{
+    border: 1px solid rgba(255, 166, 0, 0.349);
+    color: orange;
+    padding: 8px 15px;
+    border-radius: 8px  20px;
+}
+
+.hero h1{
+    color: #D4AF37;
+    margin-top: 15px;
+}
+.hero p{
+    color: gray;
+    margin-top: 15px;
+}
+
+/*courasalpart*/
+
+.corimg{
+    width: 100%;
+    height: 100vh;
+}
+/*wedding*/
+
+
+.marriage{
+    color: #D4AF37;
+    margin-left: 50px;
+    margin-top: 100px;
+}
+
+.wedd{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+.wedd img{
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+        animation: fadeUp 5s ease;
+
+
+}
+@keyframes fadeUp{
+    from{ 
+      opacity: 0;
+       transform: translateY(50px);
+       }
+    to{ 
+      
+      opacity: 1; 
+      transform: translateY(0);
+     }
+}
+/* FOOTER  */
+.footer{
+    margin-top: 100px;
+  color: #D4AF37;
+  padding: 50px 6% 30px;
+  width: 100%;
+  border: 1px solid #D4AF37;
+ 
+}
+
+.footer-container{
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr;
+  gap: 40px;
+  align-items: start;
+}
+.foot1, .foot2, .foot3{
+      border-right:1px solid #D4AF37;
+
+}
+
+.foot1 h2, .foot2 h2, .foot3 h2{
+  color: #D4AF37;
+  font-size: 22px;
+  margin-bottom: 20px;
+  position: relative;
+
+}
+
+.foot1 h2::after, .foot2 h2::after, .foot3 h2::after{
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40px;
+  height: 3px;
+  background: #D4AF37;
+  border-radius: 10px;
+}
+
+.foot1 p{
+  font-size: 14px;
+  line-height: 1.7;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+.foot1 button{
+  padding: 8px 14px;
+  background: #16294a;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  margin: 0 6px 8px 0;
+  transition: 0.3s;
+}
+
+.foot1 button:hover{
+  background: #D4AF37;
+  color: #0a1a2f;
+  transform: translateY(-3px);
+}
+
+.foot2 h4{
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: normal;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.foot2 h4:hover{
+  color:#D4AF37;
+  padding-left: 8px;
+}
+
+.foot3 p{
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+/*media qurie*/
+
+
+/* mobile */
+@media (max-width:767.99px){
+    .list{ margin-left:0; gap:12px; flex-wrap:wrap; justify-content:center; }
+    .get{ margin-left:0; }
+    .hero{ margin-top:140px; padding:0 20px; }
+    .hero h1{ font-size:28px; }
+    .corimg{ height:50vh; object-fit:cover; }
+    .marriage{ margin-left:0; margin-top:60px; text-align:center; }
+    .wedd{
+        grid-template-columns:1fr;
+        margin-left:0;
+        justify-items:center;
+        gap:25px;
+    }
+    .wedd img{ width:90%; height:300px; }
+    .footer-container{ grid-template-columns:1fr; }
+    .foot1, .foot2, .foot3{ border-right:none; }
+}
+
+/* tablet */
+@media (min-width:768px) and (max-width:990.99px){
+    .list{ margin-left:20px; gap:15px; flex-wrap:wrap; }
+    .get{ margin-left:20px; }
+    .hero{ margin-top:130px; padding:0 20px; }
+    .corimg{ height:60vh; object-fit:cover; }
+    .marriage{ margin-left:0; text-align:center; }
+    .wedd{
+        grid-template-columns:1fr 1fr;
+        margin-left:0;
+        justify-items:center;
+        gap:25px;
+    }
+    .wedd img{ width:280px; height:280px; }
+    .footer-container{ grid-template-columns:1fr 1fr; }
+}
+
+/* laptop */
+@media (min-width:991px) and (max-width:1199.99px){
+    .list{ margin-left:50px; gap:20px; }
+    .get{ margin-left:50px; }
+    .corimg{ height:80vh; }
+    .wedd{
+        grid-template-columns:1fr 1fr;
+        margin-left:0;
+        justify-items:center;
+        gap:30px;
+    }
+}
