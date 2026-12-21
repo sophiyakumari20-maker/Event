@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 body{
-  background: #000;
+  background-color: #0b1020;
    
 }
 /*nav*/
@@ -15,7 +15,7 @@ header{
     top: 0;
     z-index: 999;
     width: 100%;
-    background-color: rgb(0, 0, 0);
+    background-color:#151D32;
     padding: 15px 0;
 }
 .list{

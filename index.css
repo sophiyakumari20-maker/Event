@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body{
-  background: #000;
+  background-color: #0b1020;
 }
 /*nav*/
 header{
@@ -13,7 +13,8 @@ header{
     top: 0;
     z-index: 999;
     width: 100%;
-    background-color: rgb(0, 0, 0);
+    background-color:#151D32;
+    color:#ffffff;
     padding: 15px 0;
 }
 .list{
@@ -66,11 +67,11 @@ header{
     font-family: 'poppins' ,sans-serif;
     font-weight: 300;
     letter-spacing: 1;
+    color: #0B101b;
 }
 .work{
     padding: 10px 15px;
     color: white;
-    background-color: black;
     border-radius: 20px;
     margin: 10px;
         font-family: 'poppins' ,sans-serif;
@@ -80,7 +81,7 @@ header{
 
 /*feedback*/
 .stats{
-    background: #000;
+  background-color: #0b1020;
    
     padding: 60px 20px;
     text-align: center;
@@ -155,18 +156,22 @@ header{
 .box2{
    height: 350px;
     width: 250px;
-   
+
    
 }
 .box2 img{
     height: 250px;
     width: 100%;
+         background-color: #0b1020;
+
+
 }
 
 .boxrow2{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     margin-left: 100px;
+
 }
 .box2 h4{
     color: white;
@@ -207,8 +212,8 @@ header{
 }
 a{
     text-decoration: none;
-color: white;}
-
+    color: #0B101b;
+}
 /* FOOTER  */
 .footer{
     margin-top: 100px;
@@ -274,19 +279,19 @@ color: white;}
 }
 
 .foot2 h4{
-  color: #94a3b8;
   font-size: 14px;
   font-weight: normal;
   margin-bottom: 12px;
   cursor: pointer;
   transition: 0.3s;
+    color: #94a3b8;
+
 }
 
 .foot2 h4:hover{
   color:#D4AF37;
   padding-left: 8px;
 }
-
 .foot3 p{
   font-size: 14px;
   color: #94a3b8;
@@ -327,7 +332,7 @@ color: white;}
     .askbox{
         width: 90%;
         margin-left: 15px;
-        height: 40px;
+        height: 38px;
     }
     .footer-container{
         grid-template-columns: 1fr;
